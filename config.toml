@@ -3,7 +3,7 @@ parallel-jobs = 1
 
 [YouTube-ATV]
 app-name = "YouTube-ATV"
-patches-source = "BIRDY141/Birdy-Patches"
+patches-source = "obotkkkk/Birdy-Patches"
 rv-brand = "Birdy"
 build-mode = "module"
 arch = "arm-v7a"
